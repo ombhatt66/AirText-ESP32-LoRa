@@ -20,7 +20,6 @@ The project enables users to send text messages from a smartphone to a remote OL
 
 The ESP32 creates its own Wi-Fi hotspot and hosts a web-based messaging interface. Messages entered through the smartphone are transmitted using LoRa communication technology.
 
-![Project Overview](images/01_Om_Bhatt.png)
 
 ---
 
@@ -105,8 +104,6 @@ The receiver consists of an ESP32, a REYAX RYLR998 LoRa module and an OLED displ
 
 ### Transmitter Circuit
 
-![Transmitter Schematic](images/02_Om_Bhatt.png)
-
 | RYLR998 Pin | ESP32 Pin |
 |---|---|
 | VDD | 3.3V |
@@ -116,8 +113,6 @@ The receiver consists of an ESP32, a REYAX RYLR998 LoRa module and an OLED displ
 | RST | Not Connected |
 
 ### Receiver Circuit
-
-![Receiver Schematic](images/03_Om_Bhatt.png)
 
 #### LoRa Module Connections
 
@@ -196,8 +191,6 @@ Configure radio parameters according to applicable local regulations before tran
 
 Download and install Arduino IDE.
 
-[Download Arduino IDE](https://www.arduino.cc/en/software)
-
 ### Step 2 – Install ESP32 Board Package
 
 Open Arduino IDE and navigate to Boards Manager.
@@ -261,21 +254,16 @@ The interface is accessible while connected to the ESP32 hotspot.
 
 ### Transmitter Hardware
 
-![Transmitter Hardware](images/04_Om_Bhatt.png)
 
 ### Complete Hardware Setup
 
-![Complete Hardware Setup](images/05_Om_Bhatt.png)
 
 ### Receiver OLED Display
 
-![Receiver OLED Display](images/06_Om_Bhatt.png)
 
 ### Smartphone Messaging Interface
 
 <div align="center">
-
-<img src="images/07_Om_Bhatt.png" width="450" alt="AirText Smartphone Interface">
 
 </div>
 
